@@ -63,7 +63,7 @@ https://github.com/user-attachments/assets/1e7a28b4-d90f-4d1f-bde8-95b4c583ea32
 
 ---
 
-> *The application runs in demo mode with nearly full functionality. If you enjoy the project and want to support its development, you can get an activation key on **[Boosty](https://boosty.to/pic0)**.*
+> *The app runs in demo mode with nearly full functionality. An activation key is granted as a thank-you for any support — more details in the app's "Activation / Info" window.*
 
 > *If you found a bug or have an idea, please write to the **[Issues](https://github.com/pic-00/Syntropy/issues)** section. If possible, attach the log file (`log.txt`). You can find it here:*
 > * **Windows:** `%localappdata%/Syntropy/log.txt`
