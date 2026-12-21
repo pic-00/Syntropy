@@ -45,6 +45,7 @@
 <p align="center">
   <sub><i>* Portable version. Requires no installation or administrator privileges.</i></sub>
 </p>
+
 https://github.com/user-attachments/assets/1e7a28b4-d90f-4d1f-bde8-95b4c583ea32
 <p align="right">
   <sub>▶️ <a href="https://youtu.be/WU6KwD5nSwY?si=145tZlsEptM37Ume">HD on YouTube ↗</a></sub>
