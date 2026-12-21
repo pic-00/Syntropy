@@ -1,6 +1,7 @@
 > [!TIP]
-> <sub> [Релизы / Инфо:](https://github.com/pic-00/Syntropy/releases) - Linux v1.5 [25.11.26]<br>
-> *🎉 Та-да! GNOME и KDE Plasma на Wayland!*</sub>
+> <sub> [Релизы / Инфо:](https://github.com) [21.12.26] - Windows & Linux v1.6<br>
+> *✨ Новые эффекты, плавная графика, свои подложки,*<br>
+> *режим «Не спать» и поддержка LXQt!*</sub>
 
 <div align="center">
 
