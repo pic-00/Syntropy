@@ -15,7 +15,7 @@
   <tr>
     <td align="center" valign="top" width="360">
 
-[**📥 Download for Windows**](https://github.com/pic-00/Syntropy/releases/download/v1.6/Syntropy.exe)<br>
+[**🪟 Download for Windows 📥**](https://github.com/pic-00/Syntropy/releases/download/v1.6/Syntropy.exe)<br>
 <sub>**Windows 10**<br>**Windows 11**</sub>
 
 [![VirusTotal](https://img.shields.io/badge/VirusTotal-0%2F69%20Clean-brightgreen?logo=virustotal&style=for-the-badge)](https://www.virustotal.com/gui/file/d95329faff31e20b6ad08744cbd71ab2f1cffce6bef77116c88fc4c253440406)
@@ -23,7 +23,7 @@
 </td>
     <td align="center" valign="top" width="360">
 
-[**📥 Download for Linux**](https://github.com/pic-00/Syntropy/releases/download/v1.6/Syntropy)<br>
+[**🐧 Download for Linux 📥**](https://github.com/pic-00/Syntropy/releases/download/v1.6/Syntropy)<br>
 <sub>**Wayland:** KDE Plasma 6 / GNOME 45+<br>**X11:** KDE / GNOME / Cinnamon / LMDE / MATE / LXQt / Xfce</sub>
 
 [![VirusTotal](https://img.shields.io/badge/VirusTotal-0%2F64%20Clean-brightgreen?logo=virustotal&style=for-the-badge)](https://www.virustotal.com/gui/file/83e2835bd4c7e32ecb7671cccc2c74d5078c935ec8853127b437abfe5ab95f20)
