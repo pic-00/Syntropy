@@ -1,5 +1,5 @@
 > [!TIP]
-> <sub> [Релизы / Инфо:](https://github.com) [21.12.26] - Windows & Linux v1.6<br>
+> <sub> [Релизы / Инфо:](https://github.com/pic-00/Syntropy/releases) [21.12.26] - Windows & Linux v1.6<br>
 > *✨ Новые эффекты, плавная графика, свои подложки,*<br>
 > *режим «Не спать» и поддержка LXQt!*</sub>
 
