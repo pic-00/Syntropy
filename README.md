@@ -43,23 +43,23 @@ https://github.com/user-attachments/assets/1e7a28b4-d90f-4d1f-bde8-95b4c583ea32
 
 ## Key Features
 
-* **Faction Wars:** Cells divide into independent, color-coded teams. They capture rival territories and fight for dominance in real time.
-* **Procedural Mutations:** The engine calculates random mutation chances, generating new species with unique color palettes. No two runs are the same, and patterns never repeat.
-* **Shader Effects:** Hardware-accelerated graphics featuring soft bloom, chromatic aberration at the screen edges, vignette, and dynamic light rays.
-* **Interactive Spawning:** You can influence the balance of power—click on the desktop to spawn new clusters of glider cells and support your chosen faction.
-* **Physics-based Particles:** Cell deaths generate microparticles that smoothly drift across the screen based on the laws of physics.
-* **Adaptive Background:** The background color subtly shifts to match the tint of the currently dominant faction.
-* **Parallax Effect:** The camera shifts slightly with your cursor movements, creating a subtle 3D depth effect.
-* **Tray Control Panel:** Through the system tray icon (next to the clock), you can adjust evolution speed, AI aggression, cell size, grid gaps, effect intensity, etc.
+* **Faction Wars:** Cells split into independent teams with their own colors. They capture rival territories and fight for dominance on your screen in real time.
+* **Random Mutations:** The engine calculates spontaneous mutation chances, spawning new species with unique color palettes. Every simulation is one of a kind, and patterns never repeat.
+* **Shader Effects:** Hardware-accelerated graphics featuring smooth inertial bloom, edge chromatic aberration, vignetting, dynamic light rays, gravitational shockwave lenses, and digital glitch effects when cells die.
+* **Interactive Spawning:** Influence the balance of power — click anywhere on your desktop to spawn new cell clusters, trigger shockwaves, and support your chosen faction.
+* **Particle Physics:** Spawning and dying cells emit microparticles that scatter outward from shockwaves and drift smoothly across the screen with air drag.
+* **Adaptive Background & Custom Backdrops:** The background color smoothly shifts to match the hue of the leading faction, or you can load your own custom background image with adjustable opacity.
+* **Smooth Parallax Effect:** The scene gently shifts with your mouse cursor using a spring-damper physics model, creating a sense of depth.
+* **System Tray Controls & Caffeine Mode ("Keep Awake"):** From the tray icon near the clock, you can tweak evolution speed, aggression, cell size, and effect intensity on the fly, as well as prevent the system from sleeping or turning off the display (indefinitely or on a timer).
 
 ## Optimization & Performance
 
-* **Multi-Monitor Support:** Works seamlessly across multiple displays and ultra-wide screens, wrapping correctly around the screen edges.
-* **Lightweight Stack:** Written from scratch in C++20 and SFML 3 without any heavy third-party engines. All visual effects run on custom GLSL shaders.
-* **Zero Resource Impact:** Runs smoothly even on low-end laptops without impacting overall system performance.
-* **Smart Auto-Pause:** The simulation pauses completely (reducing CPU/GPU load to 0%) whenever you launch games, watch videos, or open full-screen applications.
-* **Persistent World:** The app automatically saves the current cell map on exit. The simulation resumes exactly where it left off after a system reboot.
-* **100% Offline:** Runs entirely local and requires no internet connection.
+* **Multi-Monitor & VSync Support:** Works seamlessly across multi-display and ultrawide setups, spanning across screen borders with vertical synchronization support.
+* **Lightweight Stack:** Built from scratch in C++20 and SFML 3 without heavy third-party engines. All visual effects run on optimized GLSL shaders using GPU vertex buffers (VBO).
+* **Low Resource Usage:** A compact application that runs smoothly even on low-end laptops without bogging down your system.
+* **Smart Auto-Pause & Power Management:** The simulation pauses completely (dropping CPU/GPU load to 0%) when you launch games, watch fullscreen videos, lock your screen, or put your PC to sleep.
+* **State Persistence:** Your cell map is automatically saved when closing the app, entering sleep mode, or rebooting your PC — the simulation picks up right where it left off.
+* **100% Offline:** Runs completely locally and requires no internet connection.
 
 ---
 
