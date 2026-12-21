@@ -18,7 +18,7 @@
 [**🪟 Скачать для Windows 📥**](https://github.com/pic-00/Syntropy/releases/download/v1.6/Syntropy.exe)<br>
 <sub>**Windows 10**<br>**Windows 11**</sub>
 
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-0%2F71%20Clean-brightgreen?logo=virustotal&style=for-the-badge)](https://www.virustotal.com/gui/file/d95329faff31e20b6ad08744cbd71ab2f1cffce6bef77116c88fc4c253440406)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-0%2F69%20Clean-brightgreen?logo=virustotal&style=for-the-badge)](https://www.virustotal.com/gui/file/d95329faff31e20b6ad08744cbd71ab2f1cffce6bef77116c88fc4c253440406)
 
 </td>
     <td align="center" valign="top" width="360">
