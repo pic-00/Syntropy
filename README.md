@@ -1,6 +1,6 @@
 
 > [!TIP]
-> <sub> [Releases / Info:](ССЫЛКА_НА_RELEASES) - Linux v1.5 <br>
+> <sub> [Releases / Info:](https://github.com/pic-00/Syntropy/releases) - Linux v1.5 [25.11.26]<br>
 > *🎉 Ta-da! GNOME and KDE Plasma on Wayland!*</sub>
 
 <div align="center">
@@ -63,9 +63,9 @@ https://github.com/user-attachments/assets/1e7a28b4-d90f-4d1f-bde8-95b4c583ea32
 
 ---
 
-> *The application runs in demo mode with nearly full functionality. If you enjoy the project and want to support its development, you can get an activation key on **[Boosty](ССЫЛКА_НА_BOOSTY)**.*
+> *The application runs in demo mode with nearly full functionality. If you enjoy the project and want to support its development, you can get an activation key on **[Boosty](https://boosty.to/pic0)**.*
 
-> *If you found a bug or have an idea, please write to the **[Issues](ССЫЛКА_НА_ISSUES)** section. If possible, attach the log file (`log.txt`). You can find it here:*
+> *If you found a bug or have an idea, please write to the **[Issues](https://github.com/pic-00/Syntropy/issues)** section. If possible, attach the log file (`log.txt`). You can find it here:*
 > * **Windows:** `%localappdata%/Syntropy/log.txt`
 > * **Linux:** `~/.config/Syntropy/log.txt`
 
