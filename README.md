@@ -43,23 +43,30 @@ https://github.com/user-attachments/assets/1e7a28b4-d90f-4d1f-bde8-95b4c583ea32
 
 ## Key Features
 
-* **Faction Wars:** Cells split into independent teams with their own colors. They capture rival territories and fight for dominance on your screen in real time.
-* **Random Mutations:** The engine calculates spontaneous mutation chances, spawning new species with unique color palettes. Every simulation is one of a kind, and patterns never repeat.
-* **Shader Effects:** Hardware-accelerated graphics featuring smooth inertial bloom, edge chromatic aberration, vignetting, dynamic light rays, gravitational shockwave lenses, and digital glitch effects when cells die.
-* **Interactive Spawning:** Influence the balance of power — click anywhere on your desktop to spawn new cell clusters, trigger shockwaves, and support your chosen faction.
-* **Particle Physics:** Spawning and dying cells emit microparticles that scatter outward from shockwaves and drift smoothly across the screen with air drag.
-* **Adaptive Background & Custom Backdrops:** The background color smoothly shifts to match the hue of the leading faction, or you can load your own custom background image with adjustable opacity.
-* **Smooth Parallax Effect:** The scene gently shifts with your mouse cursor using a spring-damper physics model, creating a sense of depth.
-* **System Tray Controls & Caffeine Mode ("Keep Awake"):** From the tray icon near the clock, you can tweak evolution speed, aggression, cell size, and effect intensity on the fly, as well as prevent the system from sleeping or turning off the display (indefinitely or on a timer).
+* **Faction Wars:** Independent cell populations with distinct color palettes conquer rival territories and battle for dominance in real time.
+* **Spontaneous Mutations:** The engine generates random mutations, spawning new species with unique hues — no two simulations are ever the same.
+* **Shader Graphics:** Hardware-accelerated visual effects including inertial glow, chromatic aberration, vignette, dynamic light rays, gravitational shockwaves, and digital noise when cells die.
+* **Interactive Spawning:** Influence the balance of power — click anywhere on your desktop to spawn new colonies, trigger shockwaves, and help your chosen faction.
+* **Particle Physics:** Cell birth and death emit clouds of microparticles that scatter from shockwaves and drift smoothly with air drag.
+* **Adaptive Background & Custom Backdrops:** The background dynamically shifts to match the leading faction's color, or you can load any custom image (including pasting directly from the clipboard via `Ctrl+V`) and adjust its opacity.
+* **Smooth Parallax:** The scene shifts gently with subtle inertia following your cursor, adding depth to your desktop.
+* **Tray Controls & «Keep Awake» Mode:** Adjust simulation speed, aggression, cell size, and effect intensity on the fly from the system tray. You can also prevent your PC from sleeping or turning off the display (indefinitely or on a timer).
 
 ## Optimization & Performance
 
-* **Multi-Monitor & VSync Support:** Works seamlessly across multi-display and ultrawide setups, spanning across screen borders with vertical synchronization support.
-* **Lightweight Stack:** Built from scratch in C++20 and SFML 3 without heavy third-party engines. All visual effects run on optimized GLSL shaders using GPU vertex buffers (VBO).
-* **Low Resource Usage:** A compact application that runs smoothly even on low-end laptops without bogging down your system.
-* **Smart Auto-Pause & Power Management:** The simulation pauses completely (dropping CPU/GPU load to 0%) when you launch games, watch fullscreen videos, lock your screen, or put your PC to sleep.
-* **State Persistence:** Your cell map is automatically saved when closing the app, entering sleep mode, or rebooting your PC — the simulation picks up right where it left off.
+* **Multi-Monitor Support:** Works seamlessly across multi-display setups and ultrawide monitors.
+* **Clean & Fast Stack:** Built from scratch in C++20 and SFML 3 without heavy game engines. All graphics are rendered using optimized GLSL shaders and vertex buffer objects (VBO).
+* **Minimal Resource Usage:** A compact, lightweight executable that runs smoothly even on low-end laptops without bogging down background processes.
+* **Smart Auto-Pause:** The simulation automatically pauses and stops consuming resources when you launch games, watch fullscreen videos, lock your screen, or put your PC to sleep.
+* **World State Persistence:** Your cell map is saved automatically on exit, reboot, or sleep — resuming from the exact same state when you return.
 * **100% Offline:** Runs completely locally and requires no internet connection.
+
+## Minimum Requirements
+
+* **OS:** Windows 10/11 or Linux (64-bit, X11 / Wayland).
+* **CPU:** Processor with **SSE4.2** support (1st-gen Intel Core i3/i5/i7, AMD FX / Ryzen, or newer).
+* **Graphics:** Any dedicated or integrated GPU supporting **OpenGL 3.0+** (Intel HD Graphics 2000+, NVIDIA GeForce 8000+, AMD Radeon HD 2000+, or newer).
+* **Memory:** ~200 MB free RAM and ~15 MB of disk space.
 
 ---
 
