@@ -9,7 +9,7 @@
 
 # 🧬SYNTROPY
 
-**Interactive live wallpaper that turns your desktop into a digital ecosystem. It is an evolutionary simulation based on Conway's Game of Life: different cellular factions spawn, mutate, and fight for survival right under your icons.**
+**Interactive live wallpaper that turns your desktop into a digital neon ecosystem. Powered by modified Game of Life evolution rules: different cell factions emerge, mutate, and fight for territory right beneath your desktop icons..**
 
 <table>
   <tr>
